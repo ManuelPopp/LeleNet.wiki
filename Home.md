@@ -1,0 +1,6 @@
+# LeleNet Wiki
+Welcome to the LeleNet wiki! In the following sections, you will find out what LeleNet is all about.
+## What is LeleNet?
+LeleNet is a collection of Python functions and code used for training CNNs and create vegetation models within the LELE project. Those models shall serve the purpose of monitoring annual change through the impact of megaherbivores. Code found in this repo, however, may also be used in other projects and applications due to the Unlicense license. Suggestions on how to improve the code or workflows are highly encouraged. Also, feel free to report any issues that occur when running the code.
+## How is it used?
+The code found in this repo can be run on the main platforms (Linux, OS, Windows) that have the required dependencies installed along with Python 3. The _.py_ files represent subsequent steps within the workflow of generating the final vegetation model. Data have to be structured in a specific file system, in order to be recognised. Currently, orthomosaics are only supported formatted as _.tif_ with 3 bands (RGB). For members of the LELE project, shapefiles containing training classes in a "Species" field can be obtained from ArcGIS Online directly. Log-in information to ArcGIS Online, however, has to be provided to the script.
