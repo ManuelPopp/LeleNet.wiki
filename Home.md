@@ -11,5 +11,20 @@ Data have to be structured in a specific file system, in order to be recognised.
 ### Executing the scipts
 The Python scripts are intended to be executed from within a Terminal or CMD prompt. Some input parameters are required while others are optional. In case of optional parameters, the script will either fall back onto some standard option, or it will assume some standard case. The latter will cause errors, if there are deviations from this standard case.
 Most importantly, the script will assume the following file system:
-main> dat> tls
-> omk
+```
+main
+└─── dat
+|    | Datasets.xlsx
+|    | SpeciesList.xlsx
+|    └─── omk
+|    |    └─── 03_2021
+|    |           [Orthomosaics for each plot as GeoTIFFs with file ending .tif]
+|    └─── tls
+|         └─── 03_2021
+|              └─── trn
+|              └───
+└─── py3
+|       DataPrep.py3
+|       LeleNet_trn.py
+└───
+```
