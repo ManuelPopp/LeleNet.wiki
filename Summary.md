@@ -1,5 +1,5 @@
-# LeleNet Wiki
-Welcome to the LeleNet wiki! In the following sections, you will find out what LeleNet is all about.
+# LeleNet Wiki Summary
+Welcome to the LeleNet wiki! In the following sections, you will find out what LeleNet is all about. This page is intended to give a brief overview about the most important facts.
 ## What is LeleNet?
 LeleNet is a collection of Python functions and code used for training CNNs and create vegetation models based on UAV RGB imagery within the [LELE Project](https://www.ifgg.kit.edu/vegetation/projekte_2144.php). Those models shall serve the purpose of monitoring annual change through the impact of megaherbivores. Code found in this repo, however, may also be used in other projects and applications due to the Unlicense license. Suggestions on how to improve the code or workflows are welcome. Also, feel free to report any issues that occur when running the code.
 ## How is it used?
