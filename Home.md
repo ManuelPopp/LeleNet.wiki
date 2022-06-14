@@ -48,8 +48,8 @@ Data may be organised using different folder names or a different folder structu
 * -wd This argument is to be used in case the script is not placed in /main/py3. When in /main/py3, the script will automatically detect the location of /main; else the parent directory (here called "main") is to be specified using -wd.
 * -name or -date The name of the folder containing the file dset_info.pkl, as well as the folders ./X, ./X_val, etc, is to be passed to this argument. It defaults to '03_2021'. The main intention is the possibility to store multiple datasets in /main/dat/[dataset_folder] and name the dataset to be used in a certain run of the script.
 
-Other options to adjust for deviations from the above shown file structure may be found in the script.
+More options to adjust for deviations from the above shown file structure may be found by running `python3 /path/to/main/py3/script_name.py -h` in a terminal.
 ### Execution of the scrips
-The script may be executed from a terminal as `python3 ~/LeleNet/py3/LeleNet_trn.py "U-Net" 10 40`. In this case, we call the script from some main folder above ./LeleNet and we specified "U-Net" as the CNN architecture to use, a batch size of 10 and a total of 40 batches.
+The scripts may be executed from a terminal as `python3 ~/LeleNet/py3/LeleNet_trn.py "U-Net" 10 40`. In this case, we call the CNN training script from some main folder above ./LeleNet and we specified "U-Net" as the CNN architecture to use, a batch size of 10 and a total of 40 batches.
 However, since the datasets for CNN training are usually large, it might be required to run the script on a server.
 Files used to submit SLURM batch jobs can be found in [/bat/lnx](https://github.com/ManuelPopp/LeleNet/tree/main/bat/lnx) of this repository.
