@@ -35,8 +35,8 @@ main
 |    |          |    └─── 0
 |    |          |          [Test masks].png
 |    |          └─── y_val
-|    |          |    └─── 0
-|    |          |          [Validation masks].png
+|    |               └─── 0
+|    |                     [Validation masks].png
 |    └─── xls
 |           Datasets.xlsx
 |           SpeciesList.xlsx
