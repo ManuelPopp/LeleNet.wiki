@@ -8,6 +8,16 @@ Contents
 * [Tree species prediction](https://github.com/ManuelPopp/LeleNet/wiki/03.-Predict-classes)
 * [Polygonize predictions](https://github.com/ManuelPopp/LeleNet/wiki/04.-Polygonize-predictions)
 
+The main directories:
+* `bat`: Contains batch files and shell scripts. It has two child directories
+    * `lin`(ux): Contains shell scripts to work on a high performance computer (for model training). Most of the files in this subdirectory are used to submit slurm jobs for various training scenarios.
+    * `win`(dows): Containd batch files that run Python scripts on a local machine. Most of the scripts require an ArcGIS Pro installation since ArcGIS Pro was used in data preparation and ArcGIS Online is used as a cloud to save ground truth data as hosted Feature Layers.
+* `dat`(a): Contains various subdirectories. In this repo, data is only stored for the purpose of visualizing the intended folder structure. Full datasets may be made available upon request.
+    * `tls`: Subdirectory containing datasets with training, validation, and test image tiles, as well as the respective ground truth data.
+    * `xls`: Subdirectory containing Excel files (.xlsx format).
+* `etc`: Contains other files that are not directly related to the workflow.
+* `py3`: Contains Python scripts.
+* `rsc`: Contains R scripts.
 ![Loxodonta africana](https://live.staticflickr.com/65535/51273679501_18a02e7a11_c_d.jpg)
 
 _Loxodonta africana_, African Elephant (a megaherbivore that might change vegetation cover over time) in the Waterberg region, South Africa. Image: M. R. Popp, 2021
