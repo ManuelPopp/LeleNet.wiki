@@ -8,7 +8,7 @@ Contents
 * [Tree species prediction](https://github.com/ManuelPopp/LeleNet/wiki/03.-Predict-classes)
 * [Polygonize predictions](https://github.com/ManuelPopp/LeleNet/wiki/04.-Polygonize-predictions)
 
-The main directories:
+The main directories of this repository:
 * `bat`: Contains batch files and shell scripts. It has two child directories
     * `lin`(ux): Contains shell scripts to work on a high performance computer (for model training). Most of the files in this subdirectory are used to submit slurm jobs for various training scenarios.
     * `win`(dows): Containd batch files that run Python scripts on a local machine. Most of the scripts require an ArcGIS Pro installation since ArcGIS Pro was used in data preparation and ArcGIS Online is used as a cloud to save ground truth data as hosted Feature Layers.
