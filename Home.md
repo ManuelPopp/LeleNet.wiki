@@ -16,8 +16,8 @@ The main directories:
     * `tls`: Subdirectory containing datasets with training, validation, and test image tiles, as well as the respective ground truth data.
     * `xls`: Subdirectory containing Excel files (.xlsx format).
 * `etc`: Contains other files that are not directly related to the workflow.
-* `py3`: Contains Python scripts.
-* `rsc`: Contains R scripts.
+* `py3`: Contains Python scripts. The main workflow (data preparation, model training, model inference, and vectorisation of predicted raster files) is realised in Python.
+* `rsc`: Contains R scripts. These are mainly for statistical calculations and data visualisation.
 
 ![Loxodonta africana](https://live.staticflickr.com/65535/51273679501_18a02e7a11_c_d.jpg)
 
