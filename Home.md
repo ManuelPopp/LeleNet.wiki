@@ -18,6 +18,7 @@ The main directories:
 * `etc`: Contains other files that are not directly related to the workflow.
 * `py3`: Contains Python scripts.
 * `rsc`: Contains R scripts.
+
 ![Loxodonta africana](https://live.staticflickr.com/65535/51273679501_18a02e7a11_c_d.jpg)
 
 _Loxodonta africana_, African Elephant (a megaherbivore that might change vegetation cover over time) in the Waterberg region, South Africa. Image: M. R. Popp, 2021
