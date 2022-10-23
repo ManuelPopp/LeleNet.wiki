@@ -22,3 +22,8 @@ The main directories of this repository:
 ![Loxodonta africana](https://live.staticflickr.com/65535/51273679501_18a02e7a11_c_d.jpg)
 
 _Loxodonta africana_, African Elephant (a megaherbivore that might change vegetation cover over time) in the Waterberg region, South Africa. Image: M. R. Popp, 2021
+
+
+
+
+"Today abstraction is no longer that of the map, the double, the mirror, or the concept. Simulation is no longer that of a territory, a referential being or substance. It is the generation by models of a real without origin or reality: A hyperreal. The territory no longer precedes the map, nor does it survive it. It is nevertheless the map that precedes the territory—precession of simulacra—that engenders the territory." ― Jean Baudrillard, Simulacra and Simulation
