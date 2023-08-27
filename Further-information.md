@@ -1,3 +1,5 @@
 The article associated with this repository was published on August 24, 2023 in Scientific Reports. It is open access and freely available on [ResearchGate](https://www.researchgate.net/publication/373386427_Consumer-grade_UAV_imagery_facilitates_semantic_segmentation_of_species-rich_savanna_tree_layers), as well as on [www.nature.com](https://www.nature.com/articles/s41598-023-40989-7). When reproducing analyses based on this repository or referring to the publication, please cite as:<br>
 
-Popp, M.R., Kalwij, J.M. Consumer-grade UAV imagery facilitates semantic segmentation of species-rich savanna tree layers. _Sci Rep_ **13**, 13892 (2023). [https://doi.org/10.1038/s41598-023-40989-7](https://doi.org/10.1038/s41598-023-40989-7)
+Popp, M.R., Kalwij, J.M. Consumer-grade UAV imagery facilitates semantic segmentation of species-rich savanna tree layers. _Sci Rep_ **13**, 13892 (2023). [https://doi.org/10.1038/s41598-023-40989-7](https://doi.org/10.1038/s41598-023-40989-7)<br>
+
+[Supplementary information](https://static-content.springer.com/esm/art%3A10.1038%2Fs41598-023-40989-7/MediaObjects/41598_2023_40989_MOESM1_ESM.pdf)
