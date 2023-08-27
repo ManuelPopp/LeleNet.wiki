@@ -7,6 +7,7 @@ Contents
 * [CNN training](https://github.com/ManuelPopp/LeleNet/wiki/02.-CNN-training)
 * [Tree species prediction](https://github.com/ManuelPopp/LeleNet/wiki/03.-Predict-classes)
 * [Polygonize predictions](https://github.com/ManuelPopp/LeleNet/wiki/04.-Polygonize-predictions)
+* [Associated publication and further information](https://github.com/ManuelPopp/LeleNet/wiki/Further-information)
 
 The main directories of this repository:
 * `bat`: Contains batch files and shell scripts. It has two child directories
